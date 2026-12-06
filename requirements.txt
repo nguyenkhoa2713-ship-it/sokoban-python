@@ -1,0 +1,5 @@
+pygame-ce>=2.5
+# tùy chọn:
+# matplotlib   (benchmark.py vẽ biểu đồ)
+# pytest       (chạy test)
+# pyinstaller  (build_exe.py)

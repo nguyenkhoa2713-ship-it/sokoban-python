@@ -1,0 +1,110 @@
+algo,level,name,boxes,heuristic,solved,moves,pushes,expanded,generated,seconds,status
+A*,1,1. Làm quen,1,auto,1,1,1,1,1,0.001,ok
+A* nhanh,1,1. Làm quen,1,auto,1,1,1,1,1,0.0,ok
+BFS,1,1. Làm quen,1,auto,1,1,1,1,1,0.0,ok
+DFS,1,1. Làm quen,1,auto,1,1,1,1,1,0.0,ok
+UCS,1,1. Làm quen,1,auto,1,1,1,1,1,0.0,ok
+Greedy,1,1. Làm quen,1,auto,1,1,1,1,1,0.0,ok
+IDA*,1,1. Làm quen,1,auto,1,1,1,1,1,0.0,ok
+Hill Climbing,1,1. Làm quen,1,auto,1,1,1,1,1,0.0,ok
+Annealing,1,1. Làm quen,1,auto,1,1,1,1,1,0.0,ok
+Q-learning,1,1. Làm quen,1,auto,1,1,1,100,1,0.0,ok
+A*,2,2. Rẽ góc,1,auto,1,5,2,3,5,0.0,ok
+A* nhanh,2,2. Rẽ góc,1,auto,1,5,2,3,5,0.0,ok
+BFS,2,2. Rẽ góc,1,auto,1,5,2,3,5,0.0,ok
+DFS,2,2. Rẽ góc,1,auto,1,5,2,2,4,0.0,ok
+UCS,2,2. Rẽ góc,1,auto,1,5,2,3,5,0.0,ok
+Greedy,2,2. Rẽ góc,1,auto,1,5,2,2,3,0.0,ok
+IDA*,2,2. Rẽ góc,1,auto,1,5,2,2,3,0.0,ok
+Hill Climbing,2,2. Rẽ góc,1,auto,1,5,2,2,4,0.007,ok
+Annealing,2,2. Rẽ góc,1,auto,1,15,4,7,14,0.0,ok
+Q-learning,2,2. Rẽ góc,1,auto,1,5,2,100,77,0.005,ok
+A*,3,3. Hai thùng,2,auto,1,7,4,6,15,0.0,ok
+A* nhanh,3,3. Hai thùng,2,auto,1,7,4,5,14,0.0,ok
+BFS,3,3. Hai thùng,2,auto,1,9,4,15,45,0.0,ok
+DFS,3,3. Hai thùng,2,auto,1,14,4,4,11,0.0,ok
+UCS,3,3. Hai thùng,2,auto,1,7,4,12,35,0.0,ok
+Greedy,3,3. Hai thùng,2,auto,1,9,4,4,10,0.0,ok
+IDA*,3,3. Hai thùng,2,auto,1,9,4,4,10,0.0,ok
+Hill Climbing,3,3. Hai thùng,2,auto,1,14,4,4,11,0.0,ok
+Annealing,3,3. Hai thùng,2,auto,1,15,4,4,10,0.0,ok
+Q-learning,3,3. Hai thùng,2,auto,1,7,4,200,427,0.03,ok
+A*,4,4. Hai đích,2,auto,1,14,3,29,100,0.001,ok
+A* nhanh,4,4. Hai đích,2,auto,1,14,3,9,36,0.0,ok
+BFS,4,4. Hai đích,2,auto,1,14,3,14,48,0.0,ok
+DFS,4,4. Hai đích,2,auto,1,14,3,3,13,0.0,ok
+UCS,4,4. Hai đích,2,auto,1,14,3,31,108,0.001,ok
+Greedy,4,4. Hai đích,2,auto,1,14,3,4,15,0.0,ok
+IDA*,4,4. Hai đích,2,auto,1,14,3,4,15,0.0,ok
+Hill Climbing,4,4. Hai đích,2,auto,1,14,3,3,13,0.0,ok
+Annealing,4,4. Hai đích,2,auto,1,36,9,15,67,0.0,ok
+Q-learning,4,4. Hai đích,2,auto,1,14,3,800,1991,0.144,ok
+A*,5,5. Ba thùng,3,auto,1,13,5,105,605,0.003,ok
+A* nhanh,5,5. Ba thùng,3,auto,1,14,5,13,87,0.001,ok
+BFS,5,5. Ba thùng,3,auto,1,23,5,131,742,0.009,ok
+DFS,5,5. Ba thùng,3,auto,1,15,5,5,36,0.0,ok
+UCS,5,5. Ba thùng,3,auto,1,13,5,321,1805,0.017,ok
+Greedy,5,5. Ba thùng,3,auto,1,23,5,5,31,0.0,ok
+IDA*,5,5. Ba thùng,3,auto,1,23,5,5,31,0.0,ok
+Hill Climbing,5,5. Ba thùng,3,auto,1,18,5,5,35,0.0,ok
+Annealing,5,5. Ba thùng,3,auto,1,86,21,31,162,0.001,ok
+Q-learning,5,5. Ba thùng,3,auto,1,14,5,1400,9645,0.296,ok
+A*,6,6. Hành lang,2,auto,1,14,4,28,98,0.001,ok
+A* nhanh,6,6. Hành lang,2,auto,1,14,4,5,17,0.0,ok
+BFS,6,6. Hành lang,2,auto,1,26,4,39,134,0.001,ok
+DFS,6,6. Hành lang,2,auto,1,14,4,4,14,0.0,ok
+UCS,6,6. Hành lang,2,auto,1,14,4,80,267,0.002,ok
+Greedy,6,6. Hành lang,2,auto,1,26,4,4,14,0.0,ok
+IDA*,6,6. Hành lang,2,auto,1,26,4,4,14,0.0,ok
+Hill Climbing,6,6. Hành lang,2,auto,1,14,4,4,14,0.0,ok
+Annealing,6,6. Hành lang,2,auto,1,42,8,32,126,0.001,ok
+Q-learning,6,6. Hành lang,2,auto,1,16,6,500,1815,0.098,ok
+A*,7,7. Ba đích dọc,3,auto,1,16,4,174,1089,0.01,ok
+A* nhanh,7,7. Ba đích dọc,3,auto,1,16,4,18,124,0.001,ok
+BFS,7,7. Ba đích dọc,3,auto,1,18,4,92,592,0.008,ok
+DFS,7,7. Ba đích dọc,3,auto,1,36,12,12,79,0.001,ok
+UCS,7,7. Ba đích dọc,3,auto,1,16,4,525,3410,0.032,ok
+Greedy,7,7. Ba đích dọc,3,auto,1,18,4,4,29,0.0,ok
+IDA*,7,7. Ba đích dọc,3,auto,1,18,4,4,29,0.0,ok
+Hill Climbing,7,7. Ba đích dọc,3,auto,1,22,4,4,33,0.0,ok
+Annealing,7,7. Ba đích dọc,3,auto,1,968,220,328,2130,0.017,ok
+Q-learning,7,7. Ba đích dọc,3,auto,1,16,4,2200,20228,0.796,ok
+A*,8,8. Bốn góc,4,auto,1,28,12,17835,152230,2.461,ok
+A* nhanh,8,8. Bốn góc,4,auto,1,28,12,21,153,0.006,ok
+BFS,8,8. Bốn góc,4,auto,1,42,12,19888,145604,3.241,ok
+DFS,8,8. Bốn góc,4,auto,1,40,12,12,115,0.001,ok
+UCS,8,8. Bốn góc,4,auto,0,,,37568,321416,6.193,timeout
+Greedy,8,8. Bốn góc,4,auto,1,42,12,12,92,0.001,ok
+IDA*,8,8. Bốn góc,4,auto,1,42,12,12,92,0.001,ok
+Hill Climbing,8,8. Bốn góc,4,auto,1,50,12,12,96,0.001,ok
+Annealing,8,8. Bốn góc,4,auto,1,230,48,67,457,0.003,ok
+A*,9,9. Thử thách,6,auto,0,,,41680,214758,6.187,timeout
+A* nhanh,9,9. Thử thách,6,auto,1,254,97,1137,5826,0.186,ok
+BFS,9,9. Thử thách,6,auto,0,,,46176,190176,6.052,timeout
+DFS,9,9. Thử thách,6,auto,0,,,81200,277299,6.011,timeout
+UCS,9,9. Thử thách,6,auto,0,,,45664,226999,6.234,timeout
+Greedy,9,9. Thử thách,6,auto,1,399,117,169,575,0.025,ok
+IDA*,9,9. Thử thách,6,auto,1,397,97,1537,5989,0.234,ok
+Hill Climbing,9,9. Thử thách,6,auto,0,,,402,1397,0.032,notfound
+Annealing,9,9. Thử thách,6,auto,0,,,60000,133089,1.771,notfound
+A*,10,10. Kho hàng,5,auto,1,15,5,112,860,0.011,ok
+A* nhanh,10,10. Kho hàng,5,auto,1,15,5,10,65,0.001,ok
+BFS,10,10. Kho hàng,5,auto,1,15,5,908,8344,0.138,ok
+DFS,10,10. Kho hàng,5,auto,1,19,5,5,32,0.001,ok
+UCS,10,10. Kho hàng,5,auto,1,15,5,1267,10943,0.147,ok
+Greedy,10,10. Kho hàng,5,auto,1,15,5,6,39,0.001,ok
+IDA*,10,10. Kho hàng,5,auto,1,15,5,6,39,0.001,ok
+Hill Climbing,10,10. Kho hàng,5,auto,1,32,5,5,42,0.001,ok
+Annealing,10,10. Kho hàng,5,auto,1,349,69,92,716,0.014,ok
+A*,5,5. Ba thùng,3,manhattan,1,13,5,146,853,0.004,ok
+A*,5,5. Ba thùng,3,push,1,13,5,146,853,0.003,ok
+A*,5,5. Ba thùng,3,matching,1,13,5,105,605,0.004,ok
+A*,7,7. Ba đích dọc,3,manhattan,1,16,4,197,1215,0.01,ok
+A*,7,7. Ba đích dọc,3,push,1,16,4,197,1215,0.009,ok
+A*,7,7. Ba đích dọc,3,matching,1,16,4,174,1089,0.013,ok
+A*,8,8. Bốn góc,4,manhattan,1,28,12,25555,206778,3.569,ok
+A*,8,8. Bốn góc,4,push,1,28,12,25555,206778,3.266,ok
+A*,8,8. Bốn góc,4,matching,1,28,12,17835,152230,2.419,ok
+A*,10,10. Kho hàng,5,manhattan,1,15,5,187,1440,0.019,ok
+A*,10,10. Kho hàng,5,push,1,15,5,187,1440,0.024,ok
+A*,10,10. Kho hàng,5,matching,1,15,5,112,860,0.017,ok
