@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sokoban: kho 20×20</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link href="/static/style.css" rel="stylesheet">
+<header><h1>Sokoban</h1>
+  <form id="auth">
+    <input id="name" placeholder="Tên" autocomplete="username" aria-label="Tên" required>
+    <input id="pw" type="password" placeholder="Mật khẩu" autocomplete="current-password" aria-label="Mật khẩu" required>
+    <button value="login">Đăng nhập</button><button value="register">Tạo tài khoản</button>
+  </form>
+  <details id="forgot"><summary>Quên mật khẩu?</summary>
+    <form id="recover">
+      <input id="rname" placeholder="Tên" autocomplete="username" aria-label="Tên tài khoản" required>
+      <input id="rcode" placeholder="Mã khôi phục" autocomplete="off" aria-label="Mã khôi phục" required>
+      <input id="rnew" type="password" placeholder="Mật khẩu mới" autocomplete="new-password" aria-label="Mật khẩu mới" minlength="6" required>
+      <button>Đặt lại mật khẩu</button>
+      <p>Không còn mã thì nhờ quản trị viên đặt lại.</p>
+    </form>
+  </details>
+  <div id="newcode" role="status" hidden>Mã khôi phục của bạn: <b id="code"></b>. Hãy chép lại và giữ kín, mã chỉ hiện lần này. <button type="button" id="saved">Tôi đã lưu mã</button></div>
+  <div id="me" hidden><b id="who"></b> <a id="adminlink" href="/admin" hidden>Quản trị</a> <button id="logout">Đăng xuất</button>
+    <details><summary>Đổi mật khẩu</summary>
+      <form id="change">
+        <input id="old" type="password" placeholder="Mật khẩu hiện tại" autocomplete="current-password" aria-label="Mật khẩu hiện tại" required>
+        <input id="new" type="password" placeholder="Mật khẩu mới" autocomplete="new-password" aria-label="Mật khẩu mới" minlength="6" required>
+        <button>Lưu mật khẩu mới</button>
+      </form>
+    </details>
+    <details><summary>Mã khôi phục</summary>
+      <form id="getcode">
+        <input id="codepw" type="password" placeholder="Mật khẩu hiện tại" autocomplete="current-password" aria-label="Mật khẩu hiện tại" required>
+        <button>Tạo mã mới</button>
+        <p>Mã cũ sẽ hết hiệu lực.</p>
+      </form>
+    </details></div>
+</header>
+<main>
+  <nav>
+    <select id="level" aria-label="Chọn màn"></select>
+    <label class="numwrap">Số màn <input id="num" type="number" min="1" max="999" value="1"></label>
+    <label><input id="duo" type="checkbox"> Đấu đôi (2 người)</label>
+    <input id="p1" value="Người 1" maxlength="20" aria-label="Tên người thứ nhất">
+    <input id="p2" value="Người 2" maxlength="20" aria-label="Tên người thứ hai">
+    <button id="play">Chơi màn này</button>
+    <button id="report" hidden>Báo cáo map này</button>
+    <button id="turn" hidden>Bắt đầu lượt người thứ hai</button>
+    <button id="next" hidden>Màn tiếp theo</button>
+    <details id="online"><summary>Đấu online</summary>
+      <button id="mkroom" type="button">Tạo phòng với màn đang chọn</button>
+      <input id="roomcode" placeholder="Mã phòng" maxlength="5" autocomplete="off" aria-label="Mã phòng">
+      <button id="joinroom" type="button">Vào phòng</button>
+      <p id="roommsg" role="status">Hai người đăng nhập, cùng vào một phòng và đua giải cùng màn. Ai xong trước thắng.</p>
+    </details>
+    <details><summary>Tạo map</summary>
+      <select id="tool" aria-label="Công cụ">
+        <option value="#">Tường</option><option value="-">Sàn (xóa)</option><option value="$">Thùng</option>
+        <option value=".">Đích</option><option value="*">Thùng trên đích</option><option value="@">Người</option>
+      </select>
+      <div id="editor"></div>
+      <input id="mapname" placeholder="Tên map" maxlength="30" aria-label="Tên map">
+      <button id="savemap">Kiểm tra và lưu map</button>
+      <div id="mine" hidden><button id="editmap">Sửa map đang chọn</button> <button id="delmap">Xóa map đang chọn</button></div>
+      <button id="newmap" hidden>Thôi sửa, tạo map mới</button>
+      <p id="mapmsg" role="status"></p>
+    </details>
+  </nav>
+  <section>
+    <h2 id="title"></h2><p id="info" role="status"></p>
+    <div id="frame"><canvas id="board" width="1200" height="1200" aria-label="Bàn chơi"></canvas></div>
+    <div id="pad"><button data-m="l">←</button><button data-m="u">↑</button><button data-m="d">↓</button><button data-m="r">→</button>
+      <button id="undo">Hoàn tác (Z)</button><button id="reset">Chơi lại (R)</button>
+      <button id="hint">Gợi ý (H)</button><button id="solve">AI giải</button><button id="mute">Âm thanh: bật</button></div>
+  </section>
+  <aside><h2>Bảng xếp hạng</h2><ol id="top"></ol><h2>Thông số của bạn</h2><dl id="stats"></dl><h2>Lịch sử ván thắng</h2><ul id="history"></ul>
+    <h2>Xem lại và so sánh</h2><button id="replay">Xem replay người đứng đầu</button> <button id="compare">So sánh thuật toán giải</button><dl id="cmp"></dl></aside>
+</main>
+<script src="/static/app.js"></script>

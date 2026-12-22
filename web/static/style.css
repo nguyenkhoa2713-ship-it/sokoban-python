@@ -1,0 +1,68 @@
+/* Sokoban: phong cách lấy cảm hứng từ Clay (nền kem, khối màu đất nặn, nút nổi có bóng) */
+:root{--bg:#fffaf0;--ink:#0a1a1a;--mute:#4d4a45;--line:#e5ddc8;--lift:#e8b94a;--deck:#1a3a3a;--pink:#ff4d8b}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Nunito,system-ui,sans-serif}
+h1,h2{font-family:'Baloo 2',Nunito,system-ui,sans-serif;margin:0;line-height:1.15}
+h1{font-size:36px}h2{font-size:21px}#title{font-size:28px}
+
+/* đầu trang */
+header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;padding:10px 20px;background:var(--bg);border-bottom:2px solid var(--line)}
+header form,#me{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+header input{width:150px}
+#adminlink{font-weight:700;color:var(--ink)}
+#forgot,#me details{position:relative}
+#newcode{position:fixed;top:76px;right:20px;z-index:30;max-width:380px;padding:12px 14px;background:#ffe0cc;border:2px solid var(--ink);border-radius:14px;box-shadow:0 6px 0 var(--ink)}
+#newcode b{font-size:20px;user-select:all;white-space:nowrap}
+#newcode button{display:block;margin-top:10px}
+/* hộp thả xuống: đổi mật khẩu, mã khôi phục, quên mật khẩu */
+#change,#recover,#getcode{position:absolute;right:0;top:30px;z-index:2;display:grid;gap:8px;width:230px;padding:12px;background:#b8a4ed;border:2px solid var(--ink);border-radius:10px}
+#change input,#recover input,#getcode input{width:100%}
+#recover p,#getcode p{margin:0;font-size:13px}
+
+/* bố cục ba cột */
+main{display:grid;grid-template-columns:250px minmax(0,1fr) 270px;gap:16px;padding:20px 16px 16px;max-width:1400px;margin:auto;align-items:start}
+nav,aside,section{padding:16px;border-radius:24px}
+nav,aside{display:flex;flex-direction:column;gap:10px}
+nav{background:#b8a4ed}aside{background:#ffb084}section{background:#f5f0e0;text-align:center}
+aside h2{margin-top:8px}
+aside p,aside dt{color:var(--ink)}aside p{margin:0}
+
+/* ô nhập và nút */
+input,select,button{font:inherit;min-height:38px;padding:6px 12px;background:#fff;color:var(--ink)}
+input,select{border:2px solid var(--line);border-radius:12px}
+nav input:not([type=checkbox]),nav select{width:100%}input[type=checkbox]{min-height:0}
+button{font-family:'Baloo 2',Nunito,system-ui,sans-serif;font-weight:600;cursor:pointer;border:2px solid var(--ink);border-radius:14px;box-shadow:0 4px 0 var(--ink);margin-bottom:4px}
+button:hover{background:#f3f5f7}
+button:active{transform:translateY(4px);box-shadow:none}
+#play,#next,#turn,#savemap,[value=login]{background:var(--pink);font-size:17px}
+#play:hover,#next:hover,#turn:hover,#savemap:hover,[value=login]:hover{background:#ff74a4}
+#hint{background:var(--lift)}#solve{background:#a4d4c5}
+:focus-visible{outline:3px solid #2f7df6;outline-offset:2px}
+summary{cursor:pointer;font-weight:600}
+details>input,details>select,details>#savemap{width:100%;margin-bottom:8px}
+nav:not(:has(#duo:checked)) :is(#p1,#p2){display:none}
+nav:not(:has(#level option[value^="gen|"]:checked)) .numwrap{display:none}
+@media(prefers-reduced-motion:no-preference){button{transition:transform .08s,box-shadow .08s}}
+
+/* bàn chơi */
+#info{margin:2px 0 12px;color:var(--mute);min-height:1.5em}
+#frame{width:min(100%,max(280px,calc(100vh - 250px)));margin:auto;padding:12px;border-radius:28px;background:var(--deck);touch-action:none}
+canvas{display:block;width:100%;aspect-ratio:1}
+#pad{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}
+#pad [data-m]{width:46px;display:none}
+
+/* cột bên phải: xếp hạng, thông số, lịch sử */
+ol,ul{margin:0;padding-left:20px}ul{list-style:none;padding:0;max-height:220px;overflow:auto}
+li{padding:5px 0;border-bottom:1px solid #0a1a1a22}
+dl{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:0}dt{color:var(--mute)}dd{margin:0;font-weight:600;text-align:right}
+
+/* trình tạo map */
+#editor{display:grid;grid-template-columns:repeat(10,1fr);gap:1px;margin:8px 0;background:var(--line);border:1px solid var(--line)}
+#editor button{min-height:0;aspect-ratio:1;padding:0;border:0;border-radius:0;box-shadow:none;margin:0;transform:none}
+#editor [data-c="#"]{background:var(--deck)}#editor [data-c="$"]{background:#c9843f}#editor [data-c="*"]{background:#2f9461}
+#editor [data-c="."],#editor [data-c="+"]{background:var(--lift)}#editor [data-c="@"]{background:#2f7df6}
+
+/* màn hình hẹp và cảm ứng */
+@media(max-width:1000px){main{grid-template-columns:minmax(0,1fr);padding:20px 10px 10px}section{order:-1;padding:10px}#frame{width:100%}}
+@media(max-width:600px){#newcode{left:12px;right:12px;top:64px;max-width:none}}
+@media(pointer:coarse),(max-width:1000px){#pad [data-m]{display:block;width:64px;min-height:48px}}

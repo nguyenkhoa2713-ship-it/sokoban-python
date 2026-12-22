@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quản trị Sokoban</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+<link href="/static/style.css" rel="stylesheet">
+<link href="/static/admin.css" rel="stylesheet">
+<header><h1>Quản trị</h1><a href="/">← Về trang chơi</a></header>
+<main class="admin">
+  <p id="msg" role="status"></p>
+
+  <section>
+    <h2>Tài khoản</h2>
+    <form id="uform"><input id="uq" placeholder="Tìm theo tên" maxlength="20" aria-label="Tìm tài khoản"><button>Tìm</button></form>
+    <div class="wrap"><table id="users">
+      <thead><tr><th>Tên</th><th>Ngày tạo</th><th>Ván thắng</th><th>Map</th><th>Trạng thái</th><th>Thao tác</th></tr></thead><tbody></tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Ván thắng</h2>
+    <form id="rform">
+      <input id="ru" placeholder="Tên người chơi" maxlength="20" aria-label="Lọc theo người chơi">
+      <input id="rk" placeholder="Mã màn, ví dụ classic:3" maxlength="60" aria-label="Lọc theo mã màn">
+      <select id="rs" aria-label="Sắp xếp"><option value="new">Mới nhất</option><option value="fast">Nhanh bất thường (bước/giây cao)</option></select>
+      <button>Lọc</button>
+    </form>
+    <div class="wrap"><table id="runs">
+      <thead><tr><th>Người chơi</th><th>Màn</th><th>Bước</th><th>Giây</th><th>Bước/giây</th><th>Ghi chú</th><th>Thao tác</th></tr></thead><tbody></tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Map tự tạo</h2>
+    <div class="wrap"><table id="maps">
+      <thead><tr><th>Mã</th><th>Tên</th><th>Tác giả</th><th>Lượt thắng</th><th>Báo cáo</th><th>Trạng thái</th><th>Thao tác</th></tr></thead><tbody></tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Nhật ký quản trị</h2>
+    <div class="wrap"><table id="audit">
+      <thead><tr><th>Lúc</th><th>Quản trị viên</th><th>Việc đã làm</th><th>Chi tiết</th></tr></thead><tbody></tbody>
+    </table></div>
+  </section>
+</main>
+<script src="/static/admin.js"></script>
